@@ -1,0 +1,20 @@
+trade_name,type,cost_usd_per_kg,is_real_quote
+Texapon SB 3 KC,surfactant,2.5,False
+Plantapon ACG 50,surfactant,6.0,False
+Plantapon LC 7,surfactant,4.5,False
+Plantacare 818,surfactant,3.5,False
+Plantacare 2000,surfactant,4.0,False
+Dehyton MC,surfactant,3.0,False
+Dehyton PK 45,surfactant,5.0,False
+Dehyton ML,surfactant,5.0,False
+Dehyton AB 30,surfactant,3.2,False
+Plantapon Amino SCG-L,surfactant,9.0,False
+Plantapon Amino KG-L,surfactant,9.5,False
+Dehyquart A-CA,surfactant,6.5,False
+Luviquat Excellence,polyelectrolyte,12.0,False
+Dehyquart CC6,polyelectrolyte,8.0,False
+Dehyquart CC7 Benz,polyelectrolyte,8.5,False
+Salcare Super 7,polyelectrolyte,10.0,False
+Arlypon F,thickener,4.0,False
+Arlypon TT,thickener,4.5,False
+water,solvent,0.001,True

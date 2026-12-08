@@ -1,0 +1,20 @@
+trade_name,type,inci_name,density_g_per_ml,is_sulfate_free,is_ethoxylate_free,smiles_basf
+Texapon SB 3 KC,surfactant,Disodium Laureth Sulfosuccinate,1.128,True,False,CCCCCCCCCCCCOCCOCCOCCOC(=O)C(CC(=O)[O-])S(=O)(=O)[O-].[Na+].[Na+]
+Plantapon ACG 50,surfactant,Disodium Cocoyl Glutamate,1.147,True,True,CCCCCCCCCCCC(=O)NC(CCC(=O)[O-])C(=O)[O-].[Na+].[Na+]
+Plantapon LC 7,surfactant,Laureth-7 Citrate,1.07,True,False,OC(CC(O)(CC(O)=O)C(OCCOCCOCCOCCOCCOCCOCCOCCCCCCCCCCCC)=O)=O
+Plantacare 818,surfactant,Coco-Glucoside,1.104,True,True,CCCCCCCCCCCCCCOC1OC(CO)C(O)C(O)C1O
+Plantacare 2000,surfactant,Decyl Glucoside,1.103,True,True,CCCCCCCCCCOC1OC(CO)C(O)C(O)C1O
+Dehyton MC,surfactant,Sodium Cocoamphoacetate,1.097,True,True,CCCCCCCCCCCC(=O)NCCN(CCO)CC(=O)[O-].[Na+]
+Dehyton PK 45,surfactant,Cocamidopropyl Betaine,1.062,True,True,CCCCCCCCCCCC(NCCC[N+](C)(C)CC([O-])=O)=O
+Dehyton ML,surfactant,Sodium Lauroamphoacetate,1.084,True,True,CCCCCCCCCCCC(NCCN(CC([O-])=O)CCO)=O.[Na+]
+Dehyton AB 30,surfactant,Coco-Betaine,1.031,True,True,CCCCCCCCCCCC[N+](C)(C)CC([O-])=O.[Na+]
+Plantapon Amino SCG-L,surfactant,Sodium Cocoyl Glutamate,1.051,True,True,[O-]C(CCC(NC(CCCCCCCCCCCCCCC)=O)C([O-])=O)=O.[Na+].[Na+]
+Plantapon Amino KG-L,surfactant,Potassium Cocoyl Glycinate,1.028,True,True,CCCCCCCCCCCC(NCC([O-])=O)=O.[K+]
+Dehyquart A-CA,surfactant,Cetrimonium Chloride,0.955,True,True,CCCCCCCCCCCCCCCC[N+](C)(C)C.[Cl-]
+Luviquat Excellence,polyelectrolyte,Polyquaternium-16,1.118,True,True,
+Dehyquart CC6,polyelectrolyte,Polyquaternium-6,1.067,True,True,
+Dehyquart CC7 Benz,polyelectrolyte,Polyquaternium-7,1.024,True,True,
+Salcare Super 7,polyelectrolyte,Polyquaternium-7,1.121,True,True,
+Arlypon F,thickener,Laureth-2,0.887,True,False,
+Arlypon TT,thickener,PEG/PPG-120/10 Trimethylolpropane Trioleate (and) Laureth-2,0.97,True,False,
+water,solvent,Aqua,0.998,True,True,
